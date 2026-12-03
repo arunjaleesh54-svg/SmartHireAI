@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHire AI | Upload Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-header">
+    <div class="brand">SmartHire <span>AI</span></div>
+    <div class="header-label">Resume Analysis Dashboard</div>
+</header>
+
+<main class="page-container">
+
+    <div class="breadcrumb">
+        Dashboard / Resume Analysis / Upload
+    </div>
+
+    <section class="page-heading">
+        <h1>Analyze Your Resume</h1>
+        <p>Upload your resume and job description to discover how well your skills match the role.</p>
+    </section>
+
+    <section class="upload-layout">
+
+        <div class="upload-card">
+
+            <h2>Upload Your Details</h2>
+            <p class="card-description">
+                Provide your resume and the job description for AI-powered analysis.
+            </p>
+
+            <form id="uploadForm">
+
+                <div class="form-group">
+                    <label for="resumeFile">Upload Resume</label>
+
+                    <div class="file-upload-box">
+                        <div class="upload-icon">↑</div>
+                        <p><strong>Choose your resume file</strong></p>
+                        <p class="file-hint">PDF or DOCX format · Maximum 5 MB</p>
+
+                        <input type="file" id="resumeFile"
+                               accept=".pdf,.docx" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="jobDescription">Job Description</label>
+
+                    <textarea id="jobDescription"
+                        placeholder="Paste the complete job description here..."
+                        rows="9" required></textarea>
+
+                    <p class="field-hint">
+                        Include the role responsibilities and required skills.
+                    </p>
+                </div>
+
+                <button type="submit" id="analyzeBtn" class="primary-btn">
+                    Analyze My Resume →
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+        </div>
+
+        <aside class="info-card">
+            <h3>What you'll get</h3>
+
+            <div class="info-item">
+                <span class="info-number">01</span>
+                <div>
+                    <strong>Skill Matching</strong>
+                    <p>Discover skills that match the job requirements.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="info-number">02</span>
+                <div>
+                    <strong>Missing Skills</strong>
+                    <p>Identify skills you need to improve.</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="info-number">03</span>
+                <div>
+                    <strong>AI Suggestions</strong>
+                    <p>Get suggestions to improve your resume.</p>
+                </div>
+            </div>
+        </aside>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

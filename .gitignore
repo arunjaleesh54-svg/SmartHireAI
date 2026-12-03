@@ -1,0 +1,24 @@
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# Secrets
+.env
+application-local.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

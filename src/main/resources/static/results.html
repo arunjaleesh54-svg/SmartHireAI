@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartHire AI | Analysis Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="results-page">
+
+    <header class="top-header">
+        <h1>SmartHire <span>AI</span></h1>
+        <p>Resume Analysis Dashboard</p>
+    </header>
+
+    <main class="dashboard">
+
+        <div class="page-heading">
+            <p>Dashboard / Resume Analysis / Results</p>
+            <h2>Your Resume Analysis</h2>
+            <span>Here is how your resume matches the job description.</span>
+        </div>
+
+        <section class="overview-grid">
+
+            <div class="panel overview-panel">
+                <h3>Analysis Overview</h3>
+                <p>Your resume has been compared with the submitted job description.</p>
+
+                <div class="overview-item">
+                    <span class="dot green-dot"></span>
+                    Matched skills identified
+                </div>
+
+                <div class="overview-item">
+                    <span class="dot orange-dot"></span>
+                    Missing skills identified
+                </div>
+
+                <div class="overview-item">
+                    <span class="dot blue-dot"></span>
+                    AI suggestions generated
+                </div>
+            </div>
+
+            <div class="panel score-panel">
+                <h3>Job Match Score</h3>
+
+                <div class="score-circle" id="scoreCircle">
+                    <div class="score-inner">
+                        <strong id="percentage">0%</strong>
+                        <small>Match Score</small>
+                    </div>
+                </div>
+
+                <p class="score-description" id="scoreDescription">
+                    Your resume match score
+                </p>
+            </div>
+
+        </section>
+
+        <section class="panel comparison-panel">
+            <h3>Skills Comparison</h3>
+
+            <div class="progress-item">
+                <div class="progress-heading">
+                    <span>Matched Skills</span>
+                    <strong id="matchedCount">0</strong>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill matched-fill"
+                         id="matchedProgress"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <div class="progress-heading">
+                    <span>Missing Skills</span>
+                    <strong id="missingCount">0</strong>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill missing-fill"
+                         id="missingProgress"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-grid">
+
+            <div class="panel">
+                <h3 class="matched-heading">Matched Skills</h3>
+                <ul id="matchedSkills" class="skill-list"></ul>
+            </div>
+
+            <div class="panel">
+                <h3 class="missing-heading">Missing Skills</h3>
+                <ul id="missingSkills" class="skill-list"></ul>
+            </div>
+
+        </section>
+
+        <section class="panel suggestions-panel">
+            <h3>✦ AI Suggestions</h3>
+            <p class="section-description">
+                Recommendations to improve your resume for this job.
+            </p>
+            <ul id="suggestions" class="suggestion-list"></ul>
+        </section>
+
+        <button class="another-button"
+                onclick="window.location.href='upload.html'">
+            Analyze Another Resume
+        </button>
+
+        <footer>
+            SmartHire AI | AI-Powered Resume Analyzer
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
